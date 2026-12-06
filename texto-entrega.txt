@@ -1,0 +1,18 @@
+PROYECTO: POKÉDEX KANTO CON REACT JS Y VITE
+
+Se desarrolló una aplicación web SPA (Single Page Application) utilizando React JS y Vite. La aplicación consume la API REST de PokéAPI para obtener y mostrar información de los 151 Pokémon de la primera generación.
+
+El diseño personalizado incluye una interfaz oscura inspirada en la Pokédex, tarjetas con colores relacionados con el tipo de cada Pokémon, buscador por nombre, número o tipo, filtros para los 18 tipos y una ventana de detalles con imagen, altura, peso y estadísticas base. También cuenta con un diseño adaptable a computadoras, tabletas y celulares.
+
+TECNOLOGÍAS UTILIZADAS:
+- React JS
+- Vite
+- JavaScript
+- CSS
+- PokéAPI (API REST)
+
+ENLACE DE GITHUB PAGES:
+PEGAR AQUÍ EL ENLACE PUBLICADO DEL REPOSITORIO
+
+CAPTURA DE PANTALLA:
+Adjuntar una captura de la aplicación ejecutándose en el navegador con los datos cargados desde PokéAPI.
